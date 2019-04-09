@@ -1,0 +1,1 @@
+# Cataloging the steps for analyzing the SharePoint and Pano metrics
